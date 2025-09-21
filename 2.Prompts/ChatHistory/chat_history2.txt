@@ -1,0 +1,2 @@
+HumanMessage(content='what is malaria describe in 10 words', additional_kwargs={}, response_metadata={})
+AIMessage(content='Malaria is a life-threatening disease caused by Plasmodium parasites primarily.', additional_kwargs={}, response_metadata={})

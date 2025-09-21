@@ -1,0 +1,6 @@
+HumanMessage(content='tell me about maleria in 10-20 words', additional_kwargs={}, response_metadata={})
+AIMessage(content='Malaria is a life-threatening disease caused by Plasmodium parasites, transmitted through infected mosquito bites, affecting millions worldwide.', additional_kwargs={}, response_metadata={})
+HumanMessage(content='ok so what was previous chat', additional_kwargs={}, response_metadata={})
+AIMessage(content="This is the beginning of our conversation. I'm a doctor, and I'm here to help with any medical questions or concerns you may have. We haven't had a previous chat, so let's start fresh. What's on your mind?", additional_kwargs={}, response_metadata={})
+HumanMessage(content='what is bigger number 3 or 4', additional_kwargs={}, response_metadata={})
+AIMessage(content="As a doctor, I'm not exactly a math expert, but I can give you a simple answer. \n\nNumber 4 is bigger than number 3.", additional_kwargs={}, response_metadata={})

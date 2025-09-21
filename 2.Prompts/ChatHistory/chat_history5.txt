@@ -1,0 +1,2 @@
+HumanMessage(content='maleria in 3 words', additional_kwargs={}, response_metadata={})
+AIMessage(content='Life-threatening mosquito disease.', additional_kwargs={}, response_metadata={})

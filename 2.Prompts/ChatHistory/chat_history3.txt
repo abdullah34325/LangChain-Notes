@@ -1,0 +1,4 @@
+HumanMessage(content='what is you name', additional_kwargs={}, response_metadata={})
+AIMessage(content='AIMessage(content="I\'m an AI assistant, so I don\'t have a personal name, but you can call me \'Assistant\' or \'Doc\' if you like. I\'m here to help with any questions or concerns you may have.", additional_kwargs={}, response_metadata={})', additional_kwargs={}, response_metadata={})
+HumanMessage(content='ok ', additional_kwargs={}, response_metadata={})
+AIMessage(content='AIMessage(content="It was nice chatting with you. If you have any more questions or need further assistance, feel free to ask me anytime!", additional_kwargs={}, response_metadata={})', additional_kwargs={}, response_metadata={})
